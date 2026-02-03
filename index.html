@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn4All - English Guide</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Fredoka+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="mascot-bg">
+        <img src="Fondo.png" alt="Mascot">
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Learn4All</h1>
+            <p class="subtitle">English Guide - Salesian Polytechnic University</p>
+        </header>
+
+        <div class="nav-tabs">
+            <button class="tab-btn active" onclick="showTab('basics')"><span>📖 Basics</span></button>
+            <button class="tab-btn" onclick="showTab('grammar')"><span>📝 Grammar</span></button>
+            <button class="tab-btn" onclick="showTab('vocabulary')"><span>💬 Vocabulary</span></button>
+            <button class="tab-btn" onclick="showTab('verbs')"><span>🔤 Verbs</span></button>
+            <button class="tab-btn" onclick="showTab('mistakes')"><span>⚠️ Common Mistakes</span></button>
+            <button class="tab-btn" onclick="showTab('practice')"><span>✏️ Practice</span></button>
+        </div>
+
+        <!-- BASICS TAB -->
+        <div id="basics" class="content-section active">
+            <div class="card">
+                <h2>Basic English for University Life</h2>
+                <p style="font-size: 1.15em; line-height: 1.8;">Follow these tips so you can communicate clearly and confidently from day one:</p>
+                
+                <ul class="tips-list">
+                    <li>Introduce yourself to peers and professors</li>
+                    <li>Ask for help when you encounter difficulties</li>
+                    <li>Participate in class activities and discussions</li>
+                    <li>Be polite in every interaction</li>
+                </ul>
+
+                <h3>Key Phrases for Daily Use</h3>
+                <div class="phrase-card">"Hello, my name is ...."</div>
+                <div class="phrase-card">"Can you help me, please?"</div>
+                <div class="phrase-card">"I don't understand this topic."</div>
+                <div class="phrase-card">"Thank you, teacher."</div>
+            </div>
+
+            <div class="card">
+                <h2>Survival English for University</h2>
+                <p style="font-size: 1.15em; margin-bottom: 20px;">Useful phrases for real-world campus situations:</p>
+                
+                <div class="phrase-card">"Can you repeat, please?"</div>
+                <div class="phrase-card">"I need more time."</div>
+                <div class="phrase-card">"I have a question."</div>
+                <div class="phrase-card">"What does this mean?"</div>
+                <div class="phrase-card">"I am ready for the exam."</div>
+            </div>
+
+            <div class="card">
+                <h2>Motivation & Learning Tips</h2>
+                <div class="example-box">
+                    <strong>Message:</strong> English is not impossible. You can learn step by step. Mistakes are part of learning.
+                </div>
+                
+                <h3>Tips:</h3>
+                <ul class="tips-list">
+                    <li>Practice every day</li>
+                    <li>Watch videos in English</li>
+                    <li>Don't be afraid to speak</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- GRAMMAR TAB -->
+        <div id="grammar" class="content-section">
+            <div class="card">
+                <h2>Basic Verb Tenses</h2>
+                <p style="font-size: 1.15em; margin-bottom: 25px;">Understand how to talk about the present, past, and future.</p>
+
+                <h3>Present Simple</h3>
+                <p style="font-size: 1.1em; margin-bottom: 15px;">Used for daily activities and habits.</p>
+                
+                <div class="example-box">
+                    <strong>Positive:</strong> Subject + Verb(s) + Complement<br>
+                    Example: "She studies design"
+                </div>
+                <div class="example-box">
+                    <strong>Negative:</strong> Subject + do/does not + Verb + Complement<br>
+                    Example: "I do not understand"
+                </div>
+                <div class="example-box">
+                    <strong>Question:</strong> Do/Does + Subject + Verb + Complement?<br>
+                    Example: "Do you study economics?"
+                </div>
+
+                <h3>Past Simple</h3>
+                <p style="font-size: 1.1em; margin-bottom: 15px;">Used for finished actions in the past.</p>
+                
+                <div class="example-box">
+                    <strong>Positive:</strong> Subject + Verb(ed/irregular) + Complement<br>
+                    Example: "I studied yesterday"
+                </div>
+                <div class="example-box">
+                    <strong>Negative:</strong> Subject + did not + Verb + Complement<br>
+                    Example: "I did not have an exam"
+                </div>
+                <div class="example-box">
+                    <strong>Question:</strong> Did + Subject + Verb + Complement?<br>
+                    Example: "Did you see the project?"
+                </div>
+
+                <h3>Future</h3>
+                <p style="font-size: 1.1em; margin-bottom: 15px;">Used for plans and goals.</p>
+                
+                <div class="example-box">
+                    <strong>Positive:</strong> Subject + will + Verb + Complement<br>
+                    Example: "I will study engineering"
+                </div>
+                <div class="example-box">
+                    <strong>Negative:</strong> Subject + will not + Verb + Complement<br>
+                    Example: "I will not fail the grade"
+                </div>
+                <div class="example-box">
+                    <strong>Question:</strong> Will + Subject + Verb + Complement?<br>
+                    Example: "Will you finish the homework?"
+                </div>
+
+                <div class="example-box" style="background: linear-gradient(135deg, #E8F5E9, #C8E6C9); border-left-color: var(--success);">
+                    <strong>Also with "going to":</strong><br>
+                    "I am going to enter university"
+                </div>
+            </div>
+        </div>
+
+        <!-- VOCABULARY TAB -->
+        <div id="vocabulary" class="content-section">
+            <div class="card">
+                <h2>Common University Vocabulary</h2>
+                
+                <h3>Academic</h3>
+                <div class="vocab-grid">
+                    <div class="vocab-item"><div class="word">Subject</div><div class="translation">Materia</div></div>
+                    <div class="vocab-item"><div class="word">Exam</div><div class="translation">Examen</div></div>
+                    <div class="vocab-item"><div class="word">Homework</div><div class="translation">Tarea</div></div>
+                    <div class="vocab-item"><div class="word">Project</div><div class="translation">Proyecto</div></div>
+                    <div class="vocab-item"><div class="word">Research</div><div class="translation">Investigación</div></div>
+                    <div class="vocab-item"><div class="word">Grade</div><div class="translation">Calificación</div></div>
+                    <div class="vocab-item"><div class="word">Assignment</div><div class="translation">Tarea asignada</div></div>
+                    <div class="vocab-item"><div class="word">Attendance</div><div class="translation">Asistencia</div></div>
+                    <div class="vocab-item"><div class="word">Lecture</div><div class="translation">Clase magistral</div></div>
+                    <div class="vocab-item"><div class="word">Syllabus</div><div class="translation">Plan de estudios</div></div>
+                    <div class="vocab-item"><div class="word">Deadline</div><div class="translation">Fecha límite</div></div>
+                    <div class="vocab-item"><div class="word">Semester</div><div class="translation">Semestre</div></div>
+                </div>
+
+                <h3>People</h3>
+                <div class="vocab-grid">
+                    <div class="vocab-item"><div class="word">Professor</div><div class="translation">Profesor</div></div>
+                    <div class="vocab-item"><div class="word">Lecturer</div><div class="translation">Catedrático</div></div>
+                    <div class="vocab-item"><div class="word">Dean</div><div class="translation">Decano</div></div>
+                    <div class="vocab-item"><div class="word">Tutor</div><div class="translation">Tutor</div></div>
+                    <div class="vocab-item"><div class="word">Advisor</div><div class="translation">Asesor</div></div>
+                    <div class="vocab-item"><div class="word">Faculty</div><div class="translation">Facultad</div></div>
+                </div>
+
+                <h3>Administrative</h3>
+                <div class="vocab-grid">
+                    <div class="vocab-item"><div class="word">Enrollment</div><div class="translation">Inscripción</div></div>
+                    <div class="vocab-item"><div class="word">Registration</div><div class="translation">Matrícula</div></div>
+                    <div class="vocab-item"><div class="word">Scholarship</div><div class="translation">Beca</div></div>
+                </div>
+
+                <h3>Campus Places</h3>
+                <div class="vocab-grid">
+                    <div class="vocab-item"><div class="word">Auditorium</div><div class="translation">Auditorio</div></div>
+                    <div class="vocab-item"><div class="word">Laboratory</div><div class="translation">Laboratorio</div></div>
+                    <div class="vocab-item"><div class="word">Dormitory</div><div class="translation">Dormitorio</div></div>
+                    <div class="vocab-item"><div class="word">Cafeteria</div><div class="translation">Cafetería</div></div>
+                    <div class="vocab-item"><div class="word">Library</div><div class="translation">Biblioteca</div></div>
+                    <div class="vocab-item"><div class="word">Gymnasium</div><div class="translation">Gimnasio</div></div>
+                    <div class="vocab-item"><div class="word">Bookstore</div><div class="translation">Librería</div></div>
+                    <div class="vocab-item"><div class="word">Lounge</div><div class="translation">Sala de estar</div></div>
+                    <div class="vocab-item"><div class="word">Health Center</div><div class="translation">Centro de salud</div></div>
+                    <div class="vocab-item"><div class="word">Stadium</div><div class="translation">Estadio</div></div>
+                </div>
+
+                <div class="example-box">
+                    <strong>Examples:</strong><br>
+                    "I have an exam tomorrow"<br>
+                    "This project is difficult"
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Vocabulary by Career</h2>
+                
+                <h3>Multimedia Design</h3>
+                <div class="vocab-grid">
+                    <div class="vocab-item"><div class="word">Animation</div><div class="translation">Animación</div></div>
+                    <div class="vocab-item"><div class="word">Image</div><div class="translation">Imagen</div></div>
+                    <div class="vocab-item"><div class="word">Video</div><div class="translation">Video</div></div>
+                    <div class="vocab-item"><div class="word">Color</div><div class="translation">Color</div></div>
+                </div>
+
+                <h3>Economics</h3>
+                <div class="vocab-grid">
+                    <div class="vocab-item"><div class="word">Market</div><div class="translation">Mercado</div></div>
+                    <div class="vocab-item"><div class="word">Money</div><div class="translation">Dinero</div></div>
+                    <div class="vocab-item"><div class="word">Profit</div><div class="translation">Ganancia</div></div>
+                    <div class="vocab-item"><div class="word">Cost</div><div class="translation">Costo</div></div>
+                </div>
+
+                <h3>Computer Engineering</h3>
+                <div class="vocab-grid">
+                    <div class="vocab-item"><div class="word">Computer</div><div class="translation">Computadora</div></div>
+                    <div class="vocab-item"><div class="word">Program</div><div class="translation">Programa</div></div>
+                    <div class="vocab-item"><div class="word">Software</div><div class="translation">Software</div></div>
+                    <div class="vocab-item"><div class="word">Data</div><div class="translation">Datos</div></div>
+                </div>
+
+                <h3>Civil Engineering</h3>
+                <div class="vocab-grid">
+                    <div class="vocab-item"><div class="word">Materials</div><div class="translation">Materiales</div></div>
+                    <div class="vocab-item"><div class="word">Structure</div><div class="translation">Estructura</div></div>
+                    <div class="vocab-item"><div class="word">Building</div><div class="translation">Edificio</div></div>
+                    <div class="vocab-item"><div class="word">Design</div><div class="translation">Diseño</div></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- VERBS TAB -->
+        <div id="verbs" class="content-section">
+            <div class="card">
+                <h2>Essential Irregular Verbs</h2>
+                <p style="font-size: 1.15em; margin-bottom: 25px;">Irregular verbs are vital because they do not follow normal rules. Memorizing these common ones is key for university success.</p>
+                
+                <table class="verb-table">
+                    <thead>
+                        <tr>
+                            <th>Base Form</th>
+                            <th>Past Simple</th>
+                            <th>Past Participle</th>
+                            <th>Translation (Spanish)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Go</td>
+                            <td>Went</td>
+                            <td>Gone</td>
+                            <td>Ir</td>
+                        </tr>
+                        <tr>
+                            <td>Do</td>
+                            <td>Did</td>
+                            <td>Done</td>
+                            <td>Hacer</td>
+                        </tr>
+                        <tr>
+                            <td>Make</td>
+                            <td>Made</td>
+                            <td>Made</td>
+                            <td>Hacer/Crear</td>
+                        </tr>
+                        <tr>
+                            <td>Take</td>
+                            <td>Took</td>
+                            <td>Taken</td>
+                            <td>Tomar</td>
+                        </tr>
+                        <tr>
+                            <td>See</td>
+                            <td>Saw</td>
+                            <td>Seen</td>
+                            <td>Ver</td>
+                        </tr>
+                        <tr>
+                            <td>Have</td>
+                            <td>Had</td>
+                            <td>Had</td>
+                            <td>Tener</td>
+                        </tr>
+                        <tr>
+                            <td>Get</td>
+                            <td>Got</td>
+                            <td>Got/Gotten</td>
+                            <td>Obtener</td>
+                        </tr>
+                        <tr>
+                            <td>Give</td>
+                            <td>Gave</td>
+                            <td>Given</td>
+                            <td>Dar</td>
+                        </tr>
+                        <tr>
+                            <td>Come</td>
+                            <td>Came</td>
+                            <td>Come</td>
+                            <td>Venir</td>
+                        </tr>
+                        <tr>
+                            <td>Know</td>
+                            <td>Knew</td>
+                            <td>Known</td>
+                            <td>Saber/Conocer</td>
+                        </tr>
+                        <tr>
+                            <td>Think</td>
+                            <td>Thought</td>
+                            <td>Thought</td>
+                            <td>Pensar</td>
+                        </tr>
+                        <tr>
+                            <td>Write</td>
+                            <td>Wrote</td>
+                            <td>Written</td>
+                            <td>Escribir</td>
+                        </tr>
+                        <tr>
+                            <td>Read</td>
+                            <td>Read</td>
+                            <td>Read</td>
+                            <td>Leer</td>
+                        </tr>
+                        <tr>
+                            <td>Speak</td>
+                            <td>Spoke</td>
+                            <td>Spoken</td>
+                            <td>Hablar</td>
+                        </tr>
+                        <tr>
+                            <td>Tell</td>
+                            <td>Told</td>
+                            <td>Told</td>
+                            <td>Decir/Contar</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="example-box">
+                    <strong>Usage examples:</strong><br>
+                    Present: "I go to university"<br>
+                    Past: "I went to university yesterday"<br>
+                    Present Perfect: "I have gone to university"
+                </div>
+            </div>
+        </div>
+
+        <!-- MISTAKES TAB -->
+        <div id="mistakes" class="content-section">
+            <div class="card">
+                <h2>Common Mistakes in English</h2>
+                <p style="font-size: 1.15em; margin-bottom: 25px;">Avoid these typical errors to sound more professional:</p>
+                
+                <table class="mistake-table">
+                    <thead>
+                        <tr>
+                            <th>❌ Wrong</th>
+                            <th>✅ Right</th>
+                            <th>Explanation</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="wrong">She study</td>
+                            <td class="right">She studies</td>
+                            <td>Always add -s or -es for third-person singular</td>
+                        </tr>
+                        <tr>
+                            <td class="wrong">I am agree</td>
+                            <td class="right">I agree</td>
+                            <td>You cannot use two main verbs together</td>
+                        </tr>
+                        <tr>
+                            <td class="wrong">He don't understand</td>
+                            <td class="right">He doesn't understand</td>
+                            <td>Third-person singular needs "doesn't"</td>
+                        </tr>
+                        <tr>
+                            <td class="wrong">I have 25 years</td>
+                            <td class="right">I am 25 years old</td>
+                            <td>In English, use "to be" for age</td>
+                        </tr>
+                        <tr>
+                            <td class="wrong">She is very much beautiful</td>
+                            <td class="right">She is very beautiful</td>
+                            <td>Use "very" before adjectives, not "much"</td>
+                        </tr>
+                        <tr>
+                            <td class="wrong">I want that you come</td>
+                            <td class="right">I want you to come</td>
+                            <td>After "want", use infinitive without "that"</td>
+                        </tr>
+                        <tr>
+                            <td class="wrong">He said me</td>
+                            <td class="right">He told me</td>
+                            <td>"Say" is not directly followed by object</td>
+                        </tr>
+                        <tr>
+                            <td class="wrong">I am boring</td>
+                            <td class="right">I am bored</td>
+                            <td>"Boring" = causes boredom, "Bored" = feels boredom</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="example-box" style="background: linear-gradient(135deg, #FFF3E0, #FFE0B2); border-left-color: var(--accent);">
+                    <strong>💡 Important tip:</strong> Be careful with these mistakes. Constant practice will help you avoid them automatically.
+                </div>
+            </div>
+        </div>
+
+        <!-- PRACTICE TAB -->
+        <div id="practice" class="content-section">
+            <div class="exercise-section">
+                <h3>Exercise 1: Rewrite the Sentences</h3>
+                <p style="font-size: 1.1em; margin-bottom: 20px;">Change the following sentence to the indicated tenses:</p>
+                
+                <div class="question">
+                    <p><strong>Base sentence:</strong> "I study for the exam"</p>
+                    <p>In the past: "I __________ for the exam yesterday."</p>
+                    <input type="text" id="ex1-1" placeholder="Write your answer here">
+                    <div id="result1-1" class="result"></div>
+                </div>
+
+                <div class="question">
+                    <p>In the future: "I __________ for the exam tomorrow."</p>
+                    <input type="text" id="ex1-2" placeholder="Write your answer here">
+                    <div id="result1-2" class="result"></div>
+                </div>
+
+                <button class="btn-check" onclick="checkExercise1()">Check Answers</button>
+            </div>
+
+            <div class="exercise-section">
+                <h3>Exercise 2: Find the Error</h3>
+                <p style="font-size: 1.1em; margin-bottom: 20px;">Correct the following sentences:</p>
+                
+                <div class="question">
+                    <p><strong>1.</strong> "She study every day."</p>
+                    <input type="text" id="ex2-1" placeholder="Write the correct sentence">
+                    <div id="result2-1" class="result"></div>
+                </div>
+
+                <div class="question">
+                    <p><strong>2.</strong> "I am agree with you."</p>
+                    <input type="text" id="ex2-2" placeholder="Write the correct sentence">
+                    <div id="result2-2" class="result"></div>
+                </div>
+
+                <div class="question">
+                    <p><strong>3.</strong> "He don't like homework."</p>
+                    <input type="text" id="ex2-3" placeholder="Write the correct sentence">
+                    <div id="result2-3" class="result"></div>
+                </div>
+
+                <button class="btn-check" onclick="checkExercise2()">Check Answers</button>
+            </div>
+
+            <div class="exercise-section">
+                <h3>Exercise 3: Campus Situations</h3>
+                <p style="font-size: 1.1em; margin-bottom: 20px;">What would you say in these situations? Choose the best phrase:</p>
+                
+                <div class="question">
+                    <p><strong>1.</strong> You didn't hear what the teacher said:</p>
+                    <div class="options" id="ex3-1-options">
+                        <div class="option" onclick="selectOption('ex3-1', 0)">a) "I am ready."</div>
+                        <div class="option" onclick="selectOption('ex3-1', 1)">b) "Can you repeat, please?"</div>
+                        <div class="option" onclick="selectOption('ex3-1', 2)">c) "I need more time."</div>
+                    </div>
+                    <div id="result3-1" class="result"></div>
+                </div>
+
+                <div class="question">
+                    <p><strong>2.</strong> You are confused about the meaning of a word:</p>
+                    <div class="options" id="ex3-2-options">
+                        <div class="option" onclick="selectOption('ex3-2', 0)">a) "Can you repeat, please?"</div>
+                        <div class="option" onclick="selectOption('ex3-2', 1)">b) "What does this mean?"</div>
+                        <div class="option" onclick="selectOption('ex3-2', 2)">c) "I am ready."</div>
+                    </div>
+                    <div id="result3-2" class="result"></div>
+                </div>
+
+                <div class="question">
+                    <p><strong>3.</strong> You need more time to complete an assignment:</p>
+                    <div class="options" id="ex3-3-options">
+                        <div class="option" onclick="selectOption('ex3-3', 0)">a) "I have a question."</div>
+                        <div class="option" onclick="selectOption('ex3-3', 1)">b) "I need more time."</div>
+                        <div class="option" onclick="selectOption('ex3-3', 2)">c) "Thank you, teacher."</div>
+                    </div>
+                    <div id="result3-3" class="result"></div>
+                </div>
+
+                <button class="btn-check" onclick="checkExercise3()">Check Answers</button>
+            </div>
+
+            <div class="exercise-section">
+                <h3>Exercise 4: Irregular Verbs</h3>
+                <p style="font-size: 1.1em; margin-bottom: 20px;">Complete with the correct form of the verb:</p>
+                
+                <div class="question">
+                    <p><strong>1.</strong> Yesterday I __________ (go) to the library.</p>
+                    <input type="text" id="ex4-1" placeholder="went">
+                    <div id="result4-1" class="result"></div>
+                </div>
+
+                <div class="question">
+                    <p><strong>2.</strong> She has __________ (see) that movie three times.</p>
+                    <input type="text" id="ex4-2" placeholder="seen">
+                    <div id="result4-2" class="result"></div>
+                </div>
+
+                <div class="question">
+                    <p><strong>3.</strong> I __________ (do) my homework last night.</p>
+                    <input type="text" id="ex4-3" placeholder="did">
+                    <div id="result4-3" class="result"></div>
+                </div>
+
+                <div class="question">
+                    <p><strong>4.</strong> They have __________ (make) a great project.</p>
+                    <input type="text" id="ex4-4" placeholder="made">
+                    <div id="result4-4" class="result"></div>
+                </div>
+
+                <button class="btn-check" onclick="checkExercise4()">Check Answers</button>
+            </div>
+
+            <div class="score-display" id="totalScore" style="display: none;">
+                <span class="emoji">🎉</span> Total Score: <span id="scoreValue">0</span>/12 <span class="emoji">🎉</span>
+            </div>
+        </div>
+
+        <footer>
+            <h2>Mission Accomplished! <span class="emoji">🎓</span></h2>
+            <p>You did it! Way to go! <span class="emoji">🌟</span></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
